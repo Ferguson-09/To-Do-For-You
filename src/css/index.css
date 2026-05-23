@@ -1,0 +1,73 @@
+@charset "utf-8";
+@import './reset.css';
+
+.container {
+    display: grid;
+    place-items: center;
+    min-height: 100svh;
+    background: linear-gradient(to right, rgb(50, 92, 216), rgb(238, 154, 161));
+}
+
+
+/* The task divs */
+.task {
+    height: 100px;
+    width: 300px;
+    border-radius: 6px;
+    background-color: white;
+    padding: 10px;
+}
+
+.tasks {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.task-sec {
+    margin: 20px 10px;
+}
+
+.done {
+    border-left: 8px solid green;
+}
+
+.tbd {
+    border-left: 8px solid red;
+}
+
+.add-box {
+    width: 300px;
+    height: 60px;
+    padding: 10px;
+    border-radius: 6px;
+}
+
+/* The search area */
+.task-edit {
+    height: 55px;
+    width: 70px;
+    margin-left: 20px;
+    border-radius: 5px;
+    background-color: rgb(43, 82, 198);
+    color: white;
+    font-weight: bold;
+}
+
+.head h1 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.task-sec {
+    display: flex;
+}
+
+.functions {
+    display: flex;
+    justify-content: space-between;
+}
+
+.icons {
+    display: flex;
+}
