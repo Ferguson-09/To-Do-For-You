@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/To-Do-For-You/static/css/main.7fd9adf8.css",
+    "main.js": "/To-Do-For-You/static/js/main.b591d1ab.js",
+    "index.html": "/To-Do-For-You/index.html",
+    "main.7fd9adf8.css.map": "/To-Do-For-You/static/css/main.7fd9adf8.css.map",
+    "main.b591d1ab.js.map": "/To-Do-For-You/static/js/main.b591d1ab.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.7fd9adf8.css",
+    "static/js/main.b591d1ab.js"
+  ]
+}
